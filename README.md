@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🏛️ AUCIS
+#  AUCIS
 ### **Autonomous Urban Crime Intelligence System**
 
 *An AI-powered autonomous surveillance system that thinks, decides, and acts — all on its own.*
@@ -11,32 +11,31 @@
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.0-3178C6?style=for-the-badge&logo=typescript&logoColor=white)](https://typescriptlang.org/)
 [![Gemini AI](https://img.shields.io/badge/Gemini-AI-4285F4?style=for-the-badge&logo=google&logoColor=white)](https://ai.google.dev/)
 
----
 
-**🌟 Built for the Google Developer Groups Hackathon 🌟**
+
 
 </div>
 
+
+
+##  What is AUCIS?
+
+Imagine a city that can **see**, **understand**, and **respond** to problems  without waiting for humans to notice. That's AUCIS.
+
+**AUCIS** is an **Autonomous Urban Crime Intelligence System** that monitors cities through CCTV cameras and citizen reports, analyzes the data using AI, and automatically dispatches response teams  all without human intervention.
+
+> *"It's like having a super smart city manager that never sleeps, never gets tired, and makes decisions in seconds."*
+
 ---
 
-## 🤔 What is AUCIS?
-
-Imagine a city that can **see**, **understand**, and **respond** to problems — without waiting for humans to notice. That's AUCIS.
-
-**AUCIS** is an **Autonomous Urban Crime Intelligence System** that monitors cities through CCTV cameras and citizen reports, analyzes the data using AI, and automatically dispatches response teams — all without human intervention.
-
-> *"It's like having a super-smart city manager that never sleeps, never gets tired, and makes decisions in seconds."*
-
----
-
-## 🎯 The Problem We're Solving
+##  The Problem We're Solving
 
 Urban areas face a common challenge:
 
-- 🚨 **Slow Response Times** — By the time someone reports an issue, it's often too late
-- 👁️ **Information Overload** — Thousands of CCTV feeds, but not enough eyes to watch them all
-- 🔄 **Manual Coordination** — Dispatching teams requires phone calls, paperwork, delays
-- 📊 **No Learning** — The same problems keep happening because the system doesn't learn
+-  **Slow Response Times** — By the time someone reports an issue, it's often too late
+-  **Information Overload** — Thousands of CCTV feeds, but not enough eyes to watch them all
+-  **Manual Coordination** — Dispatching teams requires phone calls, paperwork, delays
+-  **No Learning** — The same problems keep happening because the system doesn't learn
 
 **AUCIS fixes all of this.**
 
