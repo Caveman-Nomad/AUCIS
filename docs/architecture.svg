@@ -1,0 +1,243 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 700">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0f172a"/>
+      <stop offset="100%" style="stop-color:#1e293b"/>
+    </linearGradient>
+    <linearGradient id="senseGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#3b82f6"/>
+      <stop offset="100%" style="stop-color:#1d4ed8"/>
+    </linearGradient>
+    <linearGradient id="decideGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#8b5cf6"/>
+      <stop offset="100%" style="stop-color:#6d28d9"/>
+    </linearGradient>
+    <linearGradient id="actGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#10b981"/>
+      <stop offset="100%" style="stop-color:#059669"/>
+    </linearGradient>
+    <linearGradient id="learnGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#f59e0b"/>
+      <stop offset="100%" style="stop-color:#d97706"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="4" stdDeviation="8" flood-color="#000" flood-opacity="0.3"/>
+    </filter>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="2" result="coloredBlur"/>
+      <feMerge>
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="1000" height="700" fill="url(#bgGrad)"/>
+  
+  <!-- Grid Pattern -->
+  <g opacity="0.05">
+    <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M 30 0 L 0 0 0 30" fill="none" stroke="#fff" stroke-width="0.5"/>
+    </pattern>
+    <rect width="1000" height="700" fill="url(#grid)"/>
+  </g>
+  
+  <!-- Title -->
+  <text x="500" y="45" font-family="Arial, sans-serif" font-size="28" font-weight="bold" fill="#fff" text-anchor="middle">🏛️ AUCIS System Architecture</text>
+  <text x="500" y="70" font-family="Arial, sans-serif" font-size="14" fill="#94a3b8" text-anchor="middle">Autonomous Urban Crime Intelligence System - Sense → Decide → Act → Learn</text>
+  
+  <!-- ==================== DATA SOURCES (Left) ==================== -->
+  <g transform="translate(30, 110)">
+    <text x="80" y="0" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#64748b" text-anchor="middle">📡 DATA SOURCES</text>
+    
+    <!-- CCTV -->
+    <g transform="translate(0, 20)" filter="url(#shadow)">
+      <rect width="160" height="60" rx="8" fill="#1e293b" stroke="#334155" stroke-width="1"/>
+      <text x="80" y="25" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#e2e8f0" text-anchor="middle">📹 CCTV Cameras</text>
+      <text x="80" y="45" font-family="Arial, sans-serif" font-size="10" fill="#94a3b8" text-anchor="middle">1,240 AI-Enabled Feeds</text>
+    </g>
+    
+    <!-- Citizen App -->
+    <g transform="translate(0, 95)" filter="url(#shadow)">
+      <rect width="160" height="60" rx="8" fill="#1e293b" stroke="#334155" stroke-width="1"/>
+      <text x="80" y="25" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#e2e8f0" text-anchor="middle">📱 Citizen App</text>
+      <text x="80" y="45" font-family="Arial, sans-serif" font-size="10" fill="#94a3b8" text-anchor="middle">Real-time Complaints</text>
+    </g>
+    
+    <!-- IoT Sensors -->
+    <g transform="translate(0, 170)" filter="url(#shadow)">
+      <rect width="160" height="60" rx="8" fill="#1e293b" stroke="#334155" stroke-width="1"/>
+      <text x="80" y="25" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#e2e8f0" text-anchor="middle">🌡️ IoT Sensors</text>
+      <text x="80" y="45" font-family="Arial, sans-serif" font-size="10" fill="#94a3b8" text-anchor="middle">Environmental Data</text>
+    </g>
+  </g>
+  
+  <!-- ==================== AUTONOMOUS CORE (Center) ==================== -->
+  <g transform="translate(220, 100)">
+    <text x="280" y="10" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#f8fafc" text-anchor="middle">🤖 AUTONOMOUS CORE ENGINE</text>
+    
+    <!-- Core Container -->
+    <rect x="0" y="25" width="560" height="380" rx="16" fill="none" stroke="#475569" stroke-width="2" stroke-dasharray="8,4"/>
+    
+    <!-- 1. SENSE Module -->
+    <g transform="translate(20, 45)" filter="url(#shadow)">
+      <rect width="250" height="100" rx="12" fill="url(#senseGrad)"/>
+      <text x="125" y="30" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#fff" text-anchor="middle">1️⃣ SENSE</text>
+      <text x="125" y="50" font-family="Arial, sans-serif" font-size="11" fill="#bfdbfe" text-anchor="middle">Ingestion Service</text>
+      <line x1="20" y1="65" x2="230" y2="65" stroke="#60a5fa" stroke-width="1" opacity="0.5"/>
+      <text x="125" y="82" font-family="Arial, sans-serif" font-size="10" fill="#e0f2fe" text-anchor="middle">• Multi-source data fusion</text>
+      <text x="125" y="95" font-family="Arial, sans-serif" font-size="10" fill="#e0f2fe" text-anchor="middle">• Real-time signal capture</text>
+    </g>
+    
+    <!-- 2. DECIDE Module -->
+    <g transform="translate(290, 45)" filter="url(#shadow)">
+      <rect width="250" height="100" rx="12" fill="url(#decideGrad)"/>
+      <text x="125" y="30" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#fff" text-anchor="middle">2️⃣ DECIDE</text>
+      <text x="125" y="50" font-family="Arial, sans-serif" font-size="11" fill="#ddd6fe" text-anchor="middle">Intelligence Service</text>
+      <line x1="20" y1="65" x2="230" y2="65" stroke="#a78bfa" stroke-width="1" opacity="0.5"/>
+      <text x="125" y="82" font-family="Arial, sans-serif" font-size="10" fill="#ede9fe" text-anchor="middle">• Computer Vision Analysis</text>
+      <text x="125" y="95" font-family="Arial, sans-serif" font-size="10" fill="#ede9fe" text-anchor="middle">• Priority Scoring Engine</text>
+    </g>
+    
+    <!-- 3. ACT Module -->
+    <g transform="translate(20, 165)" filter="url(#shadow)">
+      <rect width="250" height="100" rx="12" fill="url(#actGrad)"/>
+      <text x="125" y="30" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#fff" text-anchor="middle">3️⃣ ACT</text>
+      <text x="125" y="50" font-family="Arial, sans-serif" font-size="11" fill="#a7f3d0" text-anchor="middle">Action Service</text>
+      <line x1="20" y1="65" x2="230" y2="65" stroke="#34d399" stroke-width="1" opacity="0.5"/>
+      <text x="125" y="82" font-family="Arial, sans-serif" font-size="10" fill="#d1fae5" text-anchor="middle">• Auto Team Dispatch</text>
+      <text x="125" y="95" font-family="Arial, sans-serif" font-size="10" fill="#d1fae5" text-anchor="middle">• Task Assignment Engine</text>
+    </g>
+    
+    <!-- 4. LEARN Module -->
+    <g transform="translate(290, 165)" filter="url(#shadow)">
+      <rect width="250" height="100" rx="12" fill="url(#learnGrad)"/>
+      <text x="125" y="30" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#fff" text-anchor="middle">4️⃣ LEARN</text>
+      <text x="125" y="50" font-family="Arial, sans-serif" font-size="11" fill="#fde68a" text-anchor="middle">Learning Service</text>
+      <line x1="20" y1="65" x2="230" y2="65" stroke="#fbbf24" stroke-width="1" opacity="0.5"/>
+      <text x="125" y="82" font-family="Arial, sans-serif" font-size="10" fill="#fef3c7" text-anchor="middle">• Feedback Loop</text>
+      <text x="125" y="95" font-family="Arial, sans-serif" font-size="10" fill="#fef3c7" text-anchor="middle">• Model Optimization</text>
+    </g>
+    
+    <!-- Scheduler (Center) -->
+    <g transform="translate(155, 285)" filter="url(#shadow)">
+      <rect width="250" height="70" rx="10" fill="#0f172a" stroke="#06b6d4" stroke-width="2"/>
+      <text x="125" y="28" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#22d3ee" text-anchor="middle">⚡ Scheduler</text>
+      <text x="125" y="48" font-family="Arial, sans-serif" font-size="10" fill="#67e8f9" text-anchor="middle">Autonomous Loop Controller</text>
+      <text x="125" y="62" font-family="Arial, sans-serif" font-size="9" fill="#94a3b8" text-anchor="middle">5-second decision cycles</text>
+    </g>
+    
+    <!-- Agent Memory -->
+    <g transform="translate(155, 365)" filter="url(#shadow)">
+      <rect width="250" height="35" rx="6" fill="#1e1b4b" stroke="#818cf8" stroke-width="1"/>
+      <text x="125" y="23" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#a5b4fc" text-anchor="middle">🧠 Agent Memory (State Store)</text>
+    </g>
+    
+    <!-- Flow Arrows Inside -->
+    <g stroke="#64748b" stroke-width="2" fill="none">
+      <!-- SENSE to DECIDE -->
+      <path d="M 270 95 L 290 95" marker-end="url(#arrowhead)"/>
+      <!-- DECIDE to ACT -->
+      <path d="M 415 145 L 415 165" marker-end="url(#arrowhead)"/>
+      <path d="M 415 165 L 145 165"/>
+      <path d="M 145 165 L 145 165" marker-end="url(#arrowhead)"/>
+      <!-- ACT to LEARN -->
+      <path d="M 270 215 L 290 215" marker-end="url(#arrowhead)"/>
+      <!-- LEARN back to SENSE (feedback) -->
+      <path d="M 540 145 Q 560 145 560 45 Q 560 35 145 35 Q 20 35 20 95 L 20 95" stroke="#f59e0b" stroke-dasharray="4,2"/>
+    </g>
+  </g>
+  
+  <!-- Arrow Marker -->
+  <defs>
+    <marker id="arrowhead" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#64748b"/>
+    </marker>
+  </defs>
+  
+  <!-- ==================== OUTPUT (Right) ==================== -->
+  <g transform="translate(810, 110)">
+    <text x="80" y="0" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#64748b" text-anchor="middle">🎯 OUTPUTS</text>
+    
+    <!-- Dashboard -->
+    <g transform="translate(0, 20)" filter="url(#shadow)">
+      <rect width="160" height="60" rx="8" fill="#1e293b" stroke="#334155" stroke-width="1"/>
+      <text x="80" y="25" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#e2e8f0" text-anchor="middle">📊 Admin Dashboard</text>
+      <text x="80" y="45" font-family="Arial, sans-serif" font-size="10" fill="#94a3b8" text-anchor="middle">Real-time Monitoring</text>
+    </g>
+    
+    <!-- Field Dispatch -->
+    <g transform="translate(0, 95)" filter="url(#shadow)">
+      <rect width="160" height="60" rx="8" fill="#1e293b" stroke="#334155" stroke-width="1"/>
+      <text x="80" y="25" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#e2e8f0" text-anchor="middle">🚨 Field Dispatch</text>
+      <text x="80" y="45" font-family="Arial, sans-serif" font-size="10" fill="#94a3b8" text-anchor="middle">Team Coordination</text>
+    </g>
+    
+    <!-- Incident Intel -->
+    <g transform="translate(0, 170)" filter="url(#shadow)">
+      <rect width="160" height="60" rx="8" fill="#1e293b" stroke="#334155" stroke-width="1"/>
+      <text x="80" y="25" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#e2e8f0" text-anchor="middle">🔍 Incident Intel</text>
+      <text x="80" y="45" font-family="Arial, sans-serif" font-size="10" fill="#94a3b8" text-anchor="middle">AI-Powered Analysis</text>
+    </g>
+  </g>
+  
+  <!-- Connection Lines -->
+  <g stroke="#475569" stroke-width="2" fill="none">
+    <!-- Data Sources to SENSE -->
+    <line x1="190" y1="180" x2="220" y2="180"/>
+    <line x1="190" y1="255" x2="205" y2="255"/>
+    <line x1="205" y1="255" x2="205" y2="180"/>
+    <line x1="205" y1="180" x2="220" y2="180"/>
+    <line x1="190" y1="330" x2="200" y2="330"/>
+    <line x1="200" y1="330" x2="200" y2="180"/>
+    
+    <!-- ACT to Outputs -->
+    <line x1="780" y1="310" x2="810" y2="180"/>
+    <line x1="780" y1="310" x2="810" y2="255"/>
+    <line x1="780" y1="310" x2="810" y2="330"/>
+  </g>
+  
+  <!-- ==================== TECH STACK (Bottom) ==================== -->
+  <g transform="translate(50, 520)">
+    <text x="450" y="0" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#64748b" text-anchor="middle">⚙️ TECHNOLOGY STACK</text>
+    
+    <g transform="translate(0, 20)">
+      <!-- Frontend -->
+      <g filter="url(#shadow)">
+        <rect width="280" height="130" rx="10" fill="#1e293b" stroke="#334155" stroke-width="1"/>
+        <text x="140" y="25" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#f8fafc" text-anchor="middle">🖥️ Frontend</text>
+        <line x1="20" y1="35" x2="260" y2="35" stroke="#334155"/>
+        <text x="140" y="55" font-family="Arial, sans-serif" font-size="11" fill="#94a3b8" text-anchor="middle">Next.js 14 • React • TypeScript</text>
+        <text x="140" y="75" font-family="Arial, sans-serif" font-size="11" fill="#94a3b8" text-anchor="middle">TailwindCSS • Framer Motion</text>
+        <text x="140" y="95" font-family="Arial, sans-serif" font-size="11" fill="#94a3b8" text-anchor="middle">Lucide Icons • Glass UI</text>
+        <text x="140" y="115" font-family="Arial, sans-serif" font-size="10" fill="#64748b" text-anchor="middle">Responsive Admin & Field Views</text>
+      </g>
+      
+      <!-- Backend -->
+      <g transform="translate(310, 0)" filter="url(#shadow)">
+        <rect width="280" height="130" rx="10" fill="#1e293b" stroke="#334155" stroke-width="1"/>
+        <text x="140" y="25" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#f8fafc" text-anchor="middle">⚡ Backend</text>
+        <line x1="20" y1="35" x2="260" y2="35" stroke="#334155"/>
+        <text x="140" y="55" font-family="Arial, sans-serif" font-size="11" fill="#94a3b8" text-anchor="middle">Python • FastAPI • Async</text>
+        <text x="140" y="75" font-family="Arial, sans-serif" font-size="11" fill="#94a3b8" text-anchor="middle">Autonomous Agent Loop</text>
+        <text x="140" y="95" font-family="Arial, sans-serif" font-size="11" fill="#94a3b8" text-anchor="middle">Gemini AI Vision API</text>
+        <text x="140" y="115" font-family="Arial, sans-serif" font-size="10" fill="#64748b" text-anchor="middle">Real-time Streaming Endpoints</text>
+      </g>
+      
+      <!-- AI/ML -->
+      <g transform="translate(620, 0)" filter="url(#shadow)">
+        <rect width="280" height="130" rx="10" fill="#1e293b" stroke="#334155" stroke-width="1"/>
+        <text x="140" y="25" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#f8fafc" text-anchor="middle">🧠 AI / ML</text>
+        <line x1="20" y1="35" x2="260" y2="35" stroke="#334155"/>
+        <text x="140" y="55" font-family="Arial, sans-serif" font-size="11" fill="#94a3b8" text-anchor="middle">Computer Vision (Object Detection)</text>
+        <text x="140" y="75" font-family="Arial, sans-serif" font-size="11" fill="#94a3b8" text-anchor="middle">NLP Sentiment Analysis</text>
+        <text x="140" y="95" font-family="Arial, sans-serif" font-size="11" fill="#94a3b8" text-anchor="middle">Priority Scoring Engine</text>
+        <text x="140" y="115" font-family="Arial, sans-serif" font-size="10" fill="#64748b" text-anchor="middle">Self-Learning Feedback Loop</text>
+      </g>
+    </g>
+  </g>
+  
+  <!-- Footer -->
+  <text x="500" y="685" font-family="Arial, sans-serif" font-size="11" fill="#475569" text-anchor="middle">Built with ❤️ for Smart City Initiatives • Google Developer Groups Project</text>
+</svg>
