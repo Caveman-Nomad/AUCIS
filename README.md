@@ -41,7 +41,7 @@ Urban areas face a common challenge:
 
 ---
 
-## 🧠 How It Works — The Brain Behind the System
+##  How It Works — The Brain Behind the System
 
 AUCIS operates on a simple but powerful loop that runs autonomously every 5 seconds:
 
@@ -57,46 +57,46 @@ AUCIS operates on a simple but powerful loop that runs autonomously every 5 seco
 
 | Step | What Happens | Service |
 |------|-------------|---------|
-| **1️⃣ SENSE** | Ingests live data from CCTV cameras, citizen apps, and IoT sensors | `IngestionService` |
-| **2️⃣ DECIDE** | AI analyzes the data, identifies threats, and assigns priority scores | `IntelligenceService` |
-| **3️⃣ ACT** | Automatically dispatches the right team to the right location | `ActionService` |
-| **4️⃣ LEARN** | Feeds results back to improve future decisions | `LearningService` |
+| **1️ SENSE** | Ingests live data from CCTV cameras, citizen apps, and IoT sensors | `IngestionService` |
+| **2️ DECIDE** | AI analyzes the data, identifies threats, and assigns priority scores | `IntelligenceService` |
+| **3️ ACT** | Automatically dispatches the right team to the right location | `ActionService` |
+| **4️ LEARN** | Feeds results back to improve future decisions | `LearningService` |
 
 **The magic?** All of this happens **without any human pressing a button**.
 
 ---
 
-## ✨ Features That Make Us Different
+##  Features That Make Us Different
 
-### 🤖 **Fully Autonomous Operation**
+###  **Fully Autonomous Operation**
 Once started, AUCIS runs on its own. It continuously monitors, analyzes, and responds 24/7.
 
-### 🔍 **AI-Powered Computer Vision**
+###  **AI-Powered Computer Vision**
 Using Google's Gemini AI, we analyze CCTV feeds to detect:
 - Garbage piles & overflowing bins
 - Suspicious activities
 - Traffic violations
 - Infrastructure damage
 
-### 📱 **Real-Time Citizen Integration**
+###  **Real-Time Citizen Integration**
 Citizens can report issues through the app. Our NLP engine understands the urgency and prioritizes accordingly.
 
-### ⚡ **Lightning-Fast Decisions**
+###  **Lightning-Fast Decisions**
 Traditional systems take hours. AUCIS makes decisions in **under 5 seconds**.
 
-### 📊 **Beautiful Dashboard**
+###  **Beautiful Dashboard**
 Administrators get a stunning, real-time view of everything happening in the city.
 
-### 🎯 **Smart Priority Scoring**
+###  **Smart Priority Scoring**
 Not all problems are equal. AUCIS uses a scoring engine to ensure the most critical issues get addressed first.
 
 ---
 
-## 🏗️ Project Structure
+##  Project Structure
 
 ```
 AUCIS/
-├── 🖥️ frontend/                 # Next.js 14 Application
+├──  frontend/                 # Next.js 14 Application
 │   ├── app/
 │   │   ├── (admin)/            # Admin Portal
 │   │   │   ├── dashboard/      # Mission Control Center
@@ -108,7 +108,7 @@ AUCIS/
 │   │       └── dispatch/       # Team Assignments
 │   └── components/             # Reusable UI Components
 │
-├── ⚡ backend/                  # FastAPI Python Backend
+├──  backend/                  # FastAPI Python Backend
 │   ├── main.py                 # API Entry Point
 │   └── app/
 │       ├── core/
@@ -120,12 +120,12 @@ AUCIS/
 │           ├── action.py       # ACT: Team Dispatch
 │           └── learning.py     # LEARN: Improvement Loop
 │
-└── 📚 docs/                    # Documentation & Assets
+└──  docs/                    # Documentation & Assets
 ```
 
 ---
 
-## 🚀 Getting Started
+##  Getting Started
 
 ### Prerequisites
 
@@ -134,14 +134,14 @@ Make sure you have these installed:
 - **Python** 3.10+
 - **npm** or **yarn**
 
-### 1️⃣ Clone the Repository
+### 1️ Clone the Repository
 
 ```bash
 git clone https://github.com/akshitag001/AUCIS.git
 cd AUCIS
 ```
 
-### 2️⃣ Set Up the Backend
+### 2️ Set Up the Backend
 
 ```bash
 cd backend
@@ -162,7 +162,7 @@ uvicorn main:app --reload --port 8000
 
 The backend will start at `http://localhost:8000`
 
-### 3️⃣ Set Up the Frontend
+### 3️ Set Up the Frontend
 
 ```bash
 cd frontend
@@ -176,13 +176,13 @@ npm run dev
 
 The frontend will start at `http://localhost:3000`
 
-### 4️⃣ Open Your Browser
+### 4️ Open Your Browser
 
 Navigate to `http://localhost:3000/dashboard` and watch the magic happen! ✨
 
 ---
 
-## 🎮 Exploring the Dashboard
+##  Exploring the Dashboard
 
 Once you're in, here's what you'll find:
 
@@ -197,7 +197,7 @@ Once you're in, here's what you'll find:
 
 ---
 
-## 🔧 API Endpoints
+##  API Endpoints
 
 The backend exposes these endpoints:
 
@@ -213,7 +213,7 @@ The backend exposes these endpoints:
 
 ---
 
-## 🛠️ Tech Stack
+##  Tech Stack
 
 ### Frontend
 - **Next.js 14** — React framework with App Router
@@ -233,17 +233,10 @@ The backend exposes these endpoints:
 - **NLP** — Understanding citizen complaints
 - **Priority Scoring** — Smart decision making
 
----
 
-## 👥 The Team
+##  Contributing
 
-Built with ❤️ by passionate developers for the **Google Developer Groups Hackathon**.
-
----
-
-## 🤝 Contributing
-
-We'd love your help making AUCIS even better!
+i love your help making AUCIS even better!
 
 1. Fork the repository
 2. Create your feature branch (`git checkout -b feature/AmazingFeature`)
@@ -253,19 +246,12 @@ We'd love your help making AUCIS even better!
 
 ---
 
-## 📜 License
+##  License
 
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
 ---
 
-## 🙏 Acknowledgments
-
-- **Google Developer Groups** — For the amazing hackathon opportunity
-- **Google Gemini AI** — For powerful vision capabilities
-- **The Open Source Community** — For incredible tools and frameworks
-
----
 
 <div align="center">
 
@@ -275,6 +261,5 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ---
 
-⭐ **If you found this project useful, please give it a star!** ⭐
-
+ **If you found this project useful, please give it a star!** 
 </div>
