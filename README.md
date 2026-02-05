@@ -178,7 +178,7 @@ The frontend will start at `http://localhost:3000`
 
 ### 4️ Open Your Browser
 
-Navigate to `http://localhost:3000/dashboard` and watch the magic happen! ✨
+Navigate to `http://localhost:3000/dashboard` and watch the magic happen! 
 
 ---
 
@@ -255,7 +255,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 <div align="center">
 
-### 🌆 Making Cities Smarter, One Decision at a Time
+###  Making Cities Smarter, One Decision at a Time
 
 **[Live Demo](#)** • **[Report Bug](https://github.com/akshitag001/AUCIS/issues)** • **[Request Feature](https://github.com/akshitag001/AUCIS/issues)**
 
